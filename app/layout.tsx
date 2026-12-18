@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     default: "karl-alexander",
   },
   description:
-    "Portfolio of karl-alexander — software engineer, data science, and M&A transaction services.",
+    "Portfolio of karl-alexander — Head of Finance at Compose Finance.",
   metadataBase: new URL("https://my-website.vercel.app"),
 };
 

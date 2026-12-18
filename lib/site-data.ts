@@ -129,8 +129,20 @@ export const exploringProjects: Project[] = [
 
 export const workEntries: Project[] = [
   {
+    name: "head of finance",
+    summary: "Compose Finance, Dec 2026 – present",
+    year: "2026",
+    icon: "/images/logos/compose.png",
+    tone: "slate",
+    bullets: [
+      "Head of Finance at Compose Finance, a stablecoin and fiat payments company that moves money for businesses across the US, Europe, Canada, and Australia",
+    ],
+    screenshots: [],
+    url: "https://compose.finance",
+  },
+  {
     name: "architecture & engineering",
-    summary: "legacy modernisation, target-state design",
+    summary: "PwC, Jul 2026 – Dec 2026",
     year: "2026",
     icon: "/images/logos/pwc.svg",
     tone: "slate",
@@ -139,32 +151,29 @@ export const workEntries: Project[] = [
       "Legacy modernisation, target-state design, and enterprise transformation",
       "Evaluates application stacks, defines migration paths, and builds TCO models comparing current and future-state cost, risk, and scalability",
       "Background in M&A technology due diligence and financial analysis, with hands-on work in solution architecture, modelling, and automation",
-      "Jul 2026 – present",
     ],
     screenshots: [],
   },
   {
     name: "m&a technology",
-    summary: "PwC, IT due diligence",
+    summary: "PwC, May 2024 – Jul 2026",
     year: "2024",
     icon: "/images/logos/pwc.svg",
     tone: "ocean",
     bullets: [
       "Manager — IT due diligence in M&A deals: infrastructure, apps, cybersecurity, governance, and post-deal integration",
-      "May 2024 – Jul 2026",
       "Tools: Azure AI Studio, Postman API, Python, Alteryx, Power BI",
     ],
     screenshots: [],
   },
   {
     name: "m&a financial due diligence",
-    summary: "PwC, buy & sell-side FDD",
+    summary: "PwC, Jan 2023 – Apr 2024",
     year: "2023",
     icon: "/images/logos/pwc.svg",
     tone: "sand",
     bullets: [
       "Manager — buy and sell-side financial due diligence for companies in the US and EMEA",
-      "Jan 2023 – Apr 2024",
       "Tools: financial modelling, Python, Alteryx",
     ],
     screenshots: [],
